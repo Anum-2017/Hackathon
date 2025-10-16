@@ -18,7 +18,7 @@ export default function Home() {
         
         <section className="space-y-8 pb-8 md:pb-12">
             <LiveClimateDashboard />
-            <div className="grid gap-8 grid-cols-1 lg:grid-cols-3">
+            <div className="grid gap-8 lg:grid-cols-3">
               <div className="lg:col-span-2">
                 <DisasterPredictionPanel />
               </div>
