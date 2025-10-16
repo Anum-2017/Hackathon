@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "sustainable-living",
+      "description": "A person watering a plant in a pot.",
+      "imageUrl": "https://picsum.photos/seed/1/600/400",
+      "imageHint": "sustainable living"
+    },
+    {
+      "id": "renewable-energy",
+      "description": "Wind turbines on a hill during sunset.",
+      "imageUrl": "https://picsum.photos/seed/2/600/400",
+      "imageHint": "wind turbines"
+    },
+    {
+      "id": "water-conservation",
+      "description": "Hands catching clean water from a tap.",
+      "imageUrl": "https://picsum.photos/seed/3/600/400",
+      "imageHint": "water conservation"
+    },
+    {
+      "id": "disaster-preparedness-kit",
+      "description": "An emergency preparedness kit with supplies.",
+      "imageUrl": "https://picsum.photos/seed/4/600/400",
+      "imageHint": "emergency kit"
+    },
+    {
+      "id": "community-cleanup",
+      "description": "Volunteers cleaning up a park.",
+      "imageUrl": "https://picsum.photos/seed/5/600/400",
+      "imageHint": "community cleanup"
+    },
+    {
+      "id": "understanding-smog",
+      "description": "A city skyline covered in smog.",
+      "imageUrl": "https://picsum.photos/seed/6/600/400",
+      "imageHint": "city smog"
+    }
+  ]
 }
