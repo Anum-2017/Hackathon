@@ -32,7 +32,7 @@ export function LiveClimateDashboard() {
   return (
     <div>
         <h2 className="text-2xl font-bold tracking-tight mb-4 font-headline">Live Climate Dashboard: Karachi</h2>
-        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
             <Card>
                 <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
                     <CardTitle className="text-sm font-medium">Temperature</CardTitle>
@@ -56,7 +56,7 @@ export function LiveClimateDashboard() {
                     <p className="text-xs text-muted-foreground">in the air</p>
                 </CardContent>
             </Card>
-            <Card className="md:col-span-2 lg:col-span-2">
+            <Card className="sm:col-span-2 lg:col-span-2">
                  <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
                     <CardTitle className="text-sm font-medium">Air Quality Index (AQI)</CardTitle>
                     <Wind className="h-4 w-4 text-muted-foreground" />
