@@ -2,10 +2,10 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Droplets, Thermometer, Wind, Sun, CloudRain, CloudFog } from 'lucide-react';
 
 const weatherData = {
-  temperature: 29,
-  humidity: 65,
-  aqi: 155,
-  condition: 'Smog',
+  temperature: 34,
+  humidity: 70,
+  aqi: 178,
+  condition: 'Hazy',
 };
 
 const getAQIInfo = (aqi: number) => {
@@ -22,6 +22,7 @@ const getWeatherIcon = (condition: string) => {
         case 'sunny': return <Sun className="h-6 w-6 text-yellow-500" />;
         case 'rainy': return <CloudRain className="h-6 w-6 text-blue-500" />;
         case 'smog': return <CloudFog className="h-6 w-6 text-slate-500" />;
+        case 'hazy': return <CloudFog className="h-6 w-6 text-slate-400" />;
         default: return <Sun className="h-6 w-6 text-yellow-500" />;
     }
 }

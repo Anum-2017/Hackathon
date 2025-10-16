@@ -113,9 +113,9 @@ export default function CommunityPage() {
                                 <AvatarFallback><User /></AvatarFallback>
                             </Avatar>
                             <div className="flex-1">
-                                <div className="flex items-center justify-between">
+                                <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between">
                                     <p className="font-semibold">{post.author}</p>
-                                    <div className="flex items-center text-xs text-muted-foreground">
+                                    <div className="flex items-center text-xs text-muted-foreground mt-1 sm:mt-0">
                                         <Clock className="mr-1 h-3 w-3" />
                                         <span>{post.timestamp}</span>
                                     </div>
