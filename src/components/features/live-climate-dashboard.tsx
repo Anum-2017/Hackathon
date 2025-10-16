@@ -2,10 +2,10 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Droplets, Thermometer, Wind, Sun, CloudRain, CloudFog } from 'lucide-react';
 
 const weatherData = {
-  temperature: 34,
-  humidity: 75,
-  aqi: 120,
-  condition: 'Sunny',
+  temperature: 29,
+  humidity: 65,
+  aqi: 155,
+  condition: 'Smog',
 };
 
 const getAQIInfo = (aqi: number) => {
@@ -32,7 +32,7 @@ export function LiveClimateDashboard() {
   return (
     <div>
         <h2 className="text-2xl font-bold tracking-tight mb-4 font-headline">Live Climate Dashboard: Karachi</h2>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <Card>
                 <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
                     <CardTitle className="text-sm font-medium">Temperature</CardTitle>
@@ -56,7 +56,7 @@ export function LiveClimateDashboard() {
                     <p className="text-xs text-muted-foreground">in the air</p>
                 </CardContent>
             </Card>
-            <Card className="sm:col-span-2 lg:col-span-2">
+            <Card className="col-span-1 sm:col-span-2">
                  <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
                     <CardTitle className="text-sm font-medium">Air Quality Index (AQI)</CardTitle>
                     <Wind className="h-4 w-4 text-muted-foreground" />
