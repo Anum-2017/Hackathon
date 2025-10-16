@@ -44,7 +44,7 @@ export default function AwarenessHubPage() {
                 Educational content on Pakistan’s climate challenges and green living tips.
             </p>
         </section>
-        <section className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <section className="grid gap-6 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
             {articles.map((article) => {
                 const image = PlaceHolderImages.find(img => img.id === article.imageId);
                 return (

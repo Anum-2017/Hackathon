@@ -14,7 +14,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-14 max-w-screen-2xl items-center">
-        <div className="flex items-center md:hidden">
+        <div className="mr-4 md:hidden">
             <Sheet>
                 <SheetTrigger asChild>
                   <Button variant="ghost" size="icon">
@@ -23,6 +23,12 @@ export function Header() {
                   </Button>
                 </SheetTrigger>
                 <SheetContent side="left">
+                    <Link href="/" className="mr-6 flex items-center space-x-2 mb-6">
+                        <Leaf className="h-6 w-6 text-primary" />
+                        <span className="font-bold font-headline">
+                            Climate Guardian
+                        </span>
+                    </Link>
                     <div className="flex flex-col gap-y-4 pt-8">
                     {navLinks.map((link) => (
                         <SheetClose asChild key={link.href}>
@@ -35,26 +41,26 @@ export function Header() {
                 </SheetContent>
             </Sheet>
         </div>
-        <div className="flex flex-1 items-center justify-center md:justify-start">
-            <Link href="/" className="mr-6 flex items-center space-x-2">
+        <div className="mr-6 hidden md:flex">
+            <Link href="/" className="flex items-center space-x-2">
               <Leaf className="h-6 w-6 text-primary" />
               <span className="font-bold font-headline sm:inline-block">
                 Climate Guardian
               </span>
             </Link>
-            <nav className="hidden items-center gap-4 text-sm md:flex lg:gap-6">
-              {navLinks.map((link) => (
-                 <Link
-                    key={link.href}
-                    href={link.href}
-                    className="text-foreground/60 transition-colors hover:text-foreground/80"
-                >
-                    {link.label}
-                </Link>
-              ))}
-            </nav>
         </div>
-        <div className="flex items-center justify-end space-x-2 md:space-x-4">
+        <nav className="hidden items-center gap-4 text-sm md:flex lg:gap-6">
+          {navLinks.map((link) => (
+             <Link
+                key={link.href}
+                href={link.href}
+                className="text-foreground/60 transition-colors hover:text-foreground/80"
+            >
+                {link.label}
+            </Link>
+          ))}
+        </nav>
+        <div className="flex flex-1 items-center justify-end space-x-2 md:space-x-4">
           <AuthButton />
         </div>
       </div>
